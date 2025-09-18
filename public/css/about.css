@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+.header {
+    position: relative;
+    width: 100%;
+    height: 100px;
+    background-image: url("../gambar/Dimsum\ about.png");
+    background-size: cover; 
+    background-position: center;
+    background-repeat: repeat-x;
+    padding: 1rem 0;
+    font-family: "Permanent Marker", cursive;
+}
+
+/* Container untuk header */
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center
+    
+}
+
+/* Background Pattern */
+body {
+    background-image: url(desktop.jpeg);
+    background-color: #e00c0c;
+    position: relative;
+    overflow-x: hidden;
+    
+}
+
+body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    background-color: #fff;
+    border-radius: 0 0 50% 50% / 0 0 100px 100px;
+    transform: scaleX(1.5);
+    z-index: -1;
+}
+
+/* Main Content */
+.main-content {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 5rem;
+    margin-top: 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.profile-image {
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transform: perspective(1000px) rotateY(-5deg);
+    transition: transform 0.3s ease;
+}
+
+.profile-image:hover {
+    transform: perspective(1000px) rotateY(0deg);
+}
+
+.profile-image::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, rgba(255,255,255,0.1), transparent);
+    border-radius: 50%;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.profile-image:hover img {
+    transform: scale(1);
+}
+
+.profile-text {
+    color: #333;
+}
+
+.profile-text h1 {
+    color: #FF4500;
+    font-size: 4.5rem;
+    margin-bottom: 1.5rem;
+    font-family: "Permanent Marker", cursive;
+}
+
+.profile-text p {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #FFD700;
+    color: #1a1a1a;
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}

@@ -1,0 +1,229 @@
+/* Reset dasar dan style global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* content gambar */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background-image: url("../gambar/bg.jpg");
+    background-repeat: no-repeat;
+    color: #ffff;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+
+
+/* Container utama */
+.main-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 1rem;
+    margin-bottom: 100px;
+    
+}
+
+.service-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    padding-top: 120px;
+    font-family: "Permanent Marker", cursive;
+}
+
+.service-description {
+    text-align: center;
+    color: #666;
+    margin-bottom: 3rem;
+}
+
+/* Grid untuk service options */
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 1rem;
+}
+
+.service-card {
+    text-align: center;
+    padding: 2rem;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-icon {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 1.5rem;
+}
+
+.service-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.service-card p {
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+.service-link {
+    color: #0066cc;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.service-link:hover {
+    text-decoration: underline;
+}
+
+
+/* Base styles - untuk semua ukuran layar */
+:root {
+    --max-width: 1200px;
+    --padding-x: 1rem;
+    --card-min-width: 300px;
+  }
+  
+  /* Default styling untuk desktop/laptop (lebih dari 1024px) */
+  .main-content {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 3rem var(--padding-x);
+  }
+  
+  .service-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 kolom untuk desktop */
+    gap: 2rem;
+  }
+
+  .service-grid i {
+    font-size: 5rem;
+    margin-bottom: 40px;
+    color: #e12c2c;
+    
+  }
+  
+  /* Tablet (768px - 1024px) */
+  @media screen and (max-width: 1024px) {
+    .service-grid {
+      grid-template-columns: repeat(2, 1fr); /* Tetap 2 kolom tapi lebih kecil */
+      gap: 1.5rem;
+    }
+  
+    .service-card {
+      padding: 1.5rem;
+    }
+  
+    .service-icon {
+      width: 120px;
+      height: 120px;
+    }
+  
+    .header h1 {
+      font-size: 2.2rem;
+    }
+  
+    .service-title {
+      font-size: 1.8rem;
+    }
+  
+    .footer-content {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+  }
+  
+  /* Mobile (kurang dari 768px) */
+  @media screen and (max-width: 768px) {
+    .service-grid {
+      grid-template-columns: 1fr; /* 1 kolom untuk mobile */
+      gap: 1rem;
+    }
+  
+    .service-card {
+      padding: 1rem;
+    }
+  
+    .service-icon {
+      width: 100px;
+      height: 100px;
+    }
+  
+    .header h1 {
+      font-size: 1.8rem;
+    }
+  
+    .service-title {
+      font-size: 1.5rem;
+    }
+  
+    .service-description {
+      font-size: 1rem;
+      padding: 0 1rem;
+    }
+  
+    .footer-content {
+      grid-template-columns: 1fr;
+      text-align: center;
+      gap: 1rem;
+    }
+  
+    /* Memperbaiki spacing untuk mobile */
+    .main-content {
+      padding: 2rem var(--padding-x);
+    }
+  
+    .footer {
+      padding: 1.5rem 0;
+    }
+  
+    .footer-section {
+      padding: 1rem;
+    }
+  }
+  
+  /* Small Mobile (kurang dari 480px) */
+  @media screen and (max-width: 480px) {
+    :root {
+      --padding-x: 0.8rem;
+    }
+  
+    .header h1 {
+      font-size: 1.5rem;
+    }
+  
+    .service-card {
+      margin: 0 0.5rem;
+    }
+  
+    .service-icon {
+      width: 80px;
+      height: 80px;
+    }
+  
+    .footer-section h3 {
+      font-size: 1.2rem;
+    }
+  }
+  
